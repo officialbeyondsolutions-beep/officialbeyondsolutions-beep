@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#252525"/><stop offset="1" stop-color="#090909"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b6"/><stop offset=".35" stop-color="#d5a13e"/><stop offset=".65" stop-color="#fff0b6"/><stop offset="1" stop-color="#9b6922"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bfc4c8"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<circle cx="450" cy="450" r="440" fill="#111"/>
+<circle cx="450" cy="450" r="407" fill="url(#bg)" stroke="url(#gold)" stroke-width="15"/>
+<circle cx="450" cy="450" r="386" fill="none" stroke="url(#gold)" stroke-width="4"/>
+<g transform="translate(0,-12)">
+ <path d="M300 300h135c90 0 130 37 130 99 0 41-24 69-64 82 55 10 86 45 86 94 0 69-51 105-148 105H300V300zm91 76v82h52c34 0 52-14 52-42 0-27-18-40-52-40h-52zm0 153v76h60c38 0 57-13 57-39s-19-37-57-37h-60z" fill="#000" opacity=".5" filter="url(#shadow)" transform="translate(8 9)"/>
+ <path d="M300 300h135c90 0 130 37 130 99 0 41-24 69-64 82 55 10 86 45 86 94 0 69-51 105-148 105H300V300zm91 76v82h52c34 0 52-14 52-42 0-27-18-40-52-40h-52zm0 153v76h60c38 0 57-13 57-39s-19-37-57-37h-60z" fill="url(#silver)"/>
+ <path d="M590 335c-26-31-64-47-110-47-66 0-111 34-111 85 0 45 32 67 99 85l41 11c36 10 51 23 51 45 0 27-25 45-63 45-41 0-78-19-105-51" fill="none" stroke="url(#gold)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M275 616l-36 54 91-64" fill="none" stroke="url(#gold)" stroke-width="9"/>
+</g>
+<text x="450" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="53" letter-spacing="1" fill="url(#silver)">THE <tspan fill="url(#gold)" font-weight="bold">BEYOND</tspan> SOLUTION</text>
+<text x="450" y="775" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="9" fill="#d8d8d8">IMAGINE • PLAN • GROW</text>
+</svg>
