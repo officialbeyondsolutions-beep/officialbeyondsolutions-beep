@@ -2,7 +2,7 @@
 
 <img src="assets/profile-banner.svg" alt="The Beyond Solution — Imagine, Plan, Grow" width="100%" />
 
-<img src="assets/beyond-solution-mark.svg" alt="The Beyond Solution brand mark" width="118" />
+<img src="assets/full-brand-logo.svg" alt="The Beyond Solution black and gold full brand logo" width="340" />
 
 # THE BEYOND SOLUTION
 
