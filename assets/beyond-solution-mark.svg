@@ -1,1 +1,22 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">The Beyond Solution brand mark</title>
+<desc id="desc">A clear gold and ivory BS monogram on a deep navy circular background.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F5DDA8"/>
+    <stop offset=".52" stop-color="#D5A84F"/>
+    <stop offset="1" stop-color="#A8752E"/>
+  </linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#DCE5EC"/>
+  </linearGradient>
+</defs>
+<circle cx="256" cy="256" r="246" fill="#101D2B"/>
+<circle cx="256" cy="256" r="226" fill="none" stroke="url(#gold)" stroke-width="8"/>
+<circle cx="256" cy="256" r="207" fill="none" stroke="#F4DCA8" stroke-opacity=".22" stroke-width="2"/>
+<path d="M133 130V382" stroke="url(#gold)" stroke-width="15" stroke-linecap="round"/>
+<path d="M151 145H256C319 145 346 173 346 215C346 247 328 266 301 276C340 285 365 309 365 348C365 394 331 421 264 421H151V145ZM219 205V253H257C283 253 295 245 295 229C295 213 282 205 257 205H219ZM219 309V361H264C293 361 307 352 307 335C307 318 293 309 264 309H219Z" fill="url(#ivory)"/>
+<path d="M381 176C360 153 330 141 298 141C251 141 220 167 220 205C220 239 242 256 291 270L317 277C344 285 354 295 354 311C354 331 336 344 307 344C277 344 250 331 230 309" fill="none" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 450H338" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</svg>
