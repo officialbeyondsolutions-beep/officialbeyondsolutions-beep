@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/beyond-solution-mark.svg" alt="The Beyond Solution brand mark" width="190" />
+<img src="assets/profile-banner.svg" alt="The Beyond Solution — Imagine, Plan, Grow" width="100%" />
+
+<img src="assets/beyond-solution-mark.svg" alt="The Beyond Solution brand mark" width="118" />
 
 # THE BEYOND SOLUTION
 
@@ -8,10 +10,10 @@
 
 **Building digital experiences that move businesses forward.**
 
-[![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-181818?style=for-the-badge&logo=googlechrome&logoColor=D6AD55)](#-what-we-do)
-[![Shopify](https://img.shields.io/badge/SHOPIFY_SOLUTIONS-181818?style=for-the-badge&logo=shopify&logoColor=D6AD55)](#-what-we-do)
-[![Digital Marketing](https://img.shields.io/badge/DIGITAL_MARKETING-181818?style=for-the-badge&logo=googleads&logoColor=D6AD55)](#-what-we-do)
-[![Custom Software](https://img.shields.io/badge/CUSTOM_SOFTWARE-181818?style=for-the-badge&logo=code&logoColor=D6AD55)](#-what-we-do)
+[![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-172B3B?style=for-the-badge&logo=googlechrome&logoColor=E6C98F)](#-what-we-do)
+[![Shopify](https://img.shields.io/badge/SHOPIFY_SOLUTIONS-172B3B?style=for-the-badge&logo=shopify&logoColor=E6C98F)](#-what-we-do)
+[![Digital Marketing](https://img.shields.io/badge/DIGITAL_MARKETING-172B3B?style=for-the-badge&logo=googleads&logoColor=E6C98F)](#-what-we-do)
+[![Custom Software](https://img.shields.io/badge/CUSTOM_SOFTWARE-172B3B?style=for-the-badge&logo=code&logoColor=E6C98F)](#-what-we-do)
 
 </div>
 
